@@ -1,6 +1,7 @@
 using './main.bicep'
 
 // Parameters for the Azure infrastructure deployment
-param location = 'westus3'
-param environmentPrefix = 'demo'
-param resourceGroupName = 'sdktestrg'
+// param _location = 'westus3'
+param location = 'eastus2'
+param environmentPrefix = 'demoeus2'
+param resourceGroupName = 'sdktestrgeus2'

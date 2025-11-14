@@ -12,7 +12,7 @@ param resourceGroupName string = '${environmentPrefix}-rg'
 
 // Variables
 var acrName = '${environmentPrefix}acr${uniqueString(resourceGroupName)}'
-var akvName = '${environmentPrefix}-akv-${uniqueString(resourceGroupName)}'
+var akvName = take('${environmentPrefix}-akv-${uniqueString(resourceGroupName)}', 24)
 var aksName = '${environmentPrefix}-aks'
 var managedIdentityName = '${environmentPrefix}-mi'
 
